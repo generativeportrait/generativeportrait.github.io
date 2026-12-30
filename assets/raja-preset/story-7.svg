@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <radialGradient id="bp-bg7" cx="50%" cy="48%" r="72%">
+      <stop offset="0%" stop-color="#141F2E"/>
+      <stop offset="100%" stop-color="#090F18"/>
+    </radialGradient>
+    <pattern id="bp-grid7" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arr7" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6" stroke="#C43E54" stroke-width="1.2" fill="none"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="540" fill="url(#bp-bg7)"/>
+  <rect width="960" height="540" fill="url(#bp-grid7)"/>
+
+  <!-- Architectural Border & Registration Marks -->
+  <rect x="24" y="24" width="912" height="492" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1"/>
+  <rect x="34" y="34" width="892" height="472" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="0.8"/>
+  <path d="M24 24 h-12 M24 24 v-12 M936 24 h12 M936 24 v-12 M24 516 h-12 M24 516 v12 M936 516 h12 M936 516 v12" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1.1"/>
+
+  <!-- Left: Exploded Optical Camera Lens Elements + Pure Sensor -->
+  <g transform="translate(88, 128)">
+    <!-- Pure CMOS Sensor Chip -->
+    <rect x="10" y="64" width="44" height="122" rx="4" fill="#0B131F" stroke="#FFFFFF" stroke-width="1.7"/>
+    <rect x="19" y="84" width="26" height="82" stroke="#C43E54" stroke-width="1.3"/>
+    <g stroke="#C43E54" stroke-opacity="0.6" stroke-width="0.8">
+      <line x1="27" y1="84" x2="27" y2="166"/><line x1="36" y1="84" x2="36" y2="166"/>
+      <line x1="19" y1="106" x2="45" y2="106"/><line x1="19" y1="126" x2="45" y2="126"/><line x1="19" y1="146" x2="45" y2="146"/>
+    </g>
+    <!-- Floating Glass Lens Elements -->
+    <ellipse cx="96" cy="125" rx="12" ry="60" fill="#0B131F" stroke="#FFFFFF" stroke-width="1.5"/>
+    <ellipse cx="144" cy="125" rx="16" ry="70" fill="#0B131F" stroke="#FFFFFF" stroke-width="1.5"/>
+    <ellipse cx="198" cy="125" rx="14" ry="64" fill="#0B131F" stroke="#C43E54" stroke-width="1.5"/>
+    <ellipse cx="250" cy="125" rx="20" ry="76" fill="#0B131F" stroke="#FFFFFF" stroke-width="1.7"/>
+    <!-- Optical Axis Line -->
+    <line x1="-10" y1="125" x2="290" y2="125" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="5 4"/>
+    <text x="132" y="236" fill="#FFFFFF" fill-opacity="0.82" font-family="monospace" font-size="11" text-anchor="middle">EXPLODED PURE SENSOR OPTICS</text>
+  </g>
+
+  <!-- Center Flow: ANTI-HDR / SDR Natural Signal Callout -->
+  <g stroke="#C43E54" stroke-width="1.5">
+    <line x1="382" y1="253" x2="556" y2="253" marker-end="url(#arr7)"/>
+  </g>
+  <rect x="398" y="196" width="144" height="38" rx="4" fill="#0B131F" stroke="#C43E54" stroke-width="1.4"/>
+  <text x="470" y="213" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle">SDR · ANTI-HDR</text>
+  <text x="470" y="227" fill="#C43E54" font-family="monospace" font-size="9.5" text-anchor="middle">NO ARTIFICIAL SHARPEN</text>
+
+  <!-- Right: Smartphone Viewfinder Sketch Showing Flower + Organic Texture (IG Ready) -->
+  <g transform="translate(592, 74)">
+    <!-- Phone Frame -->
+    <rect x="0" y="0" width="234" height="352" rx="24" fill="#0B131F" stroke="#FFFFFF" stroke-width="1.8"/>
+    <rect x="14" y="18" width="206" height="278" rx="12" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.2"/>
+    <!-- Rule of Thirds Grid -->
+    <g stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="0.8">
+      <line x1="82" y1="18" x2="82" y2="296"/>
+      <line x1="152" y1="18" x2="152" y2="296"/>
+      <line x1="14" y1="110" x2="220" y2="110"/>
+      <line x1="14" y1="204" x2="220" y2="204"/>
+    </g>
+    <!-- Sketched Botanical Flower (honoring SDR flower photo test!) -->
+    <g transform="translate(117, 148)" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 16 V112" stroke-width="1.6"/>
+      <path d="M0 78 C-28 66 -38 42 -12 48 C-2 52 0 68 0 78 Z"/>
+      <path d="M0 86 C28 74 38 52 12 58 C2 62 0 76 0 86 Z"/>
+      <!-- Flower Petals Wireframe -->
+      <path d="M0 0 C-18 -38 -2 -58 0 -64 C2 -58 18 -38 0 0 Z" stroke="#C43E54"/>
+      <path d="M0 0 C-36 -18 -54 -2 -58 0 C-54 2 -36 18 0 0 Z"/>
+      <path d="M0 0 C36 -18 54 -2 58 0 C54 2 36 18 0 0 Z"/>
+      <path d="M0 0 C-30 -32 -42 -48 -38 -52 C-34 -48 -18 -30 0 0 Z" stroke-opacity="0.8"/>
+      <path d="M0 0 C30 -32 42 -48 38 -52 C34 -48 18 -30 0 0 Z" stroke-opacity="0.8"/>
+      <path d="M0 0 C-24 22 -34 36 -30 40 C-26 36 -12 20 0 0 Z" stroke-opacity="0.8"/>
+      <path d="M0 0 C24 22 34 36 30 40 C26 36 12 20 0 0 Z" stroke-opacity="0.8"/>
+      <circle cx="0" cy="0" r="10" fill="#0B131F" stroke="#C43E54" stroke-width="1.6"/>
+    </g>
+    <!-- Shutter + Live LUT Ready Bar -->
+    <circle cx="117" cy="324" r="16" stroke="#FFFFFF" stroke-width="1.5"/>
+    <circle cx="117" cy="324" r="11" stroke="#C43E54" stroke-width="1.4"/>
+    <text x="117" y="42" fill="#C43E54" font-family="monospace" font-size="10" font-weight="bold" text-anchor="middle">IG-READY · PURE TEXTURE</text>
+  </g>
+
+  <text x="480" y="476" fill="#FFFFFF" fill-opacity="0.78" font-family="monospace" font-size="12" text-anchor="middle" letter-spacing="2.2">SCENE 07 // 2026+ PURE SENSOR CAMERA ARCHITECTURE</text>
+</svg>

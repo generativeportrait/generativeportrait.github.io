@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 450" fill="none">
+  <defs>
+    <radialGradient id="p1-bg" cx="50%" cy="50%" r="72%">
+      <stop offset="0%" stop-color="#141F2E"/>
+      <stop offset="100%" stop-color="#090F18"/>
+    </radialGradient>
+    <pattern id="p1-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="0.7"/>
+    </pattern>
+    <marker id="p1-arr" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto">
+      <path d="M0,1 L6,3.5 L0,6" stroke="#C43E54" stroke-width="1.2" fill="none"/>
+    </marker>
+  </defs>
+
+  <rect width="1050" height="450" fill="url(#p1-bg)"/>
+  <rect width="1050" height="450" fill="url(#p1-grid)"/>
+
+  <!-- 21:9 Anamorphic Blueprint Frame -->
+  <rect x="22" y="22" width="1006" height="406" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="1"/>
+  <rect x="31" y="31" width="988" height="388" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="0.8"/>
+  <path d="M22 22 h-10 M22 22 v-10 M1028 22 h10 M1028 22 v-10 M22 428 h-10 M22 428 v10 M1028 428 h10 M1028 428 v10" stroke="#FFFFFF" stroke-opacity="0.48" stroke-width="1.1"/>
+
+  <!-- Left Schematic: STILL PHOTO (.XMP + .DNG) -->
+  <g transform="translate(76, 98)">
+    <rect x="0" y="0" width="256" height="214" rx="6" fill="#0B131F" stroke="#FFFFFF" stroke-width="1.7"/>
+    <rect x="18" y="18" width="220" height="136" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2"/>
+    <path d="M32 132 L88 76 L134 118 L174 84 L224 132" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="188" cy="54" r="14" stroke="#C43E54" stroke-width="1.4"/>
+    <text x="128" y="188" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle" letter-spacing="1.5">STILLS · .XMP / .DNG</text>
+  </g>
+
+  <!-- Center Cross-Calibration Matrix -->
+  <g transform="translate(525, 205)">
+    <polygon points="0,-64 60,0 0,64 -60,0" fill="#0B131F" stroke="#C43E54" stroke-width="1.6"/>
+    <polygon points="0,-38 35,0 0,38 -35,0" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.1" stroke-dasharray="3 3"/>
+    <circle cx="0" cy="0" r="8" fill="#C43E54" stroke="#FFFFFF" stroke-width="1.2"/>
+    <text x="0" y="94" fill="#C43E54" font-family="monospace" font-size="12" font-weight="bold" text-anchor="middle" letter-spacing="1.6">1:1 COLOR MATCH</text>
+  </g>
+
+  <!-- Bidirectional Parity Signals -->
+  <line x1="342" y1="195" x2="452" y2="195" stroke="#C43E54" stroke-width="1.6" marker-end="url(#p1-arr)"/>
+  <line x1="458" y1="215" x2="348" y2="215" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#p1-arr)"/>
+  <line x1="708" y1="195" x2="598" y2="195" stroke="#C43E54" stroke-width="1.6" marker-end="url(#p1-arr)"/>
+  <line x1="592" y1="215" x2="702" y2="215" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#p1-arr)"/>
+
+  <!-- Right Schematic: MOTION VIDEO (.CUBE 33-PT) -->
+  <g transform="translate(718, 98)">
+    <rect x="0" y="0" width="256" height="214" rx="6" fill="#0B131F" stroke="#FFFFFF" stroke-width="1.7"/>
+    <rect x="18" y="18" width="220" height="136" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2"/>
+    <!-- Film Sprockets -->
+    <g stroke="#FFFFFF" stroke-opacity="0.48" stroke-width="1">
+      <rect x="28" y="25" width="12" height="8"/><rect x="52" y="25" width="12" height="8"/><rect x="76" y="25" width="12" height="8"/><rect x="100" y="25" width="12" height="8"/><rect x="124" y="25" width="12" height="8"/><rect x="148" y="25" width="12" height="8"/><rect x="172" y="25" width="12" height="8"/><rect x="196" y="25" width="12" height="8"/><rect x="216" y="25" width="12" height="8"/>
+      <rect x="28" y="139" width="12" height="8"/><rect x="52" y="139" width="12" height="8"/><rect x="76" y="139" width="12" height="8"/><rect x="100" y="139" width="12" height="8"/><rect x="124" y="139" width="12" height="8"/><rect x="148" y="139" width="12" height="8"/><rect x="172" y="139" width="12" height="8"/><rect x="196" y="139" width="12" height="8"/><rect x="216" y="139" width="12" height="8"/>
+    </g>
+    <!-- Timeline Waveform + Playhead -->
+    <line x1="36" y1="86" x2="220" y2="86" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+    <path d="M40 86 L62 66 L86 104 L112 72 L140 100 L166 64 L192 96 L216 86" stroke="#C43E54" stroke-width="1.6"/>
+    <line x1="128" y1="48" x2="128" y2="124" stroke="#FFFFFF" stroke-width="1.3"/>
+    <text x="128" y="188" fill="#FFFFFF" font-family="monospace" font-size="14" font-weight="bold" text-anchor="middle" letter-spacing="1.5">MOTION · .CUBE LUT</text>
+  </g>
+
+  <text x="525" y="388" fill="#FFFFFF" fill-opacity="0.7" font-family="monospace" font-size="12" text-anchor="middle" letter-spacing="2.2">FIG 01 // CROSS-CALIBRATED PHOTO &amp; VIDEO PIPELINE</text>
+</svg>

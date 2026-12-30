@@ -1,0 +1,15 @@
+# aisoed.com — Ai Soedharmo Business Ecosystem
+
+> Personal branding, biografi wirausaha, arsitektur AI agent, dan ekosistem bisnis Ai Soedharmo (Aisoed).
+
+## Halaman Ekosistem
+- [Beranda (aisoed.com)](/)
+- [Muslim Leveling](/muslim-leveling)
+- [aiKreatif Web Builder](/aikreatif)
+- [10S AI Kitchen](/10s-ai-kitchen)
+- [Sarung Valhalla](/sarung-valhalla)
+- [Raja Preset](/raja-preset)
+- [RAJA CAMERA Privacy Policy](/raja-preset/privacy-policy)
+- [House by Kang](/house-by-kang)
+- [Generative Portrait](/generative-portrait)
+- [KUY PLANNER RESERVE](/kuy-planner)

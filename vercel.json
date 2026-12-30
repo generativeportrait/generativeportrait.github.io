@@ -1,0 +1,42 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/raja-preset/privacy-policy",
+      "destination": "/raja-preset/privacy-policy/index.html"
+    },
+    {
+      "source": "/muslim-leveling",
+      "destination": "/muslim-leveling/index.html"
+    },
+    {
+      "source": "/aikreatif",
+      "destination": "/aikreatif/index.html"
+    },
+    {
+      "source": "/10s-ai-kitchen",
+      "destination": "/10s-ai-kitchen/index.html"
+    },
+    {
+      "source": "/sarung-valhalla",
+      "destination": "/sarung-valhalla/index.html"
+    },
+    {
+      "source": "/raja-preset",
+      "destination": "/raja-preset/index.html"
+    },
+    {
+      "source": "/house-by-kang",
+      "destination": "/house-by-kang/index.html"
+    },
+    {
+      "source": "/generative-portrait",
+      "destination": "/generative-portrait/index.html"
+    },
+    {
+      "source": "/kuy-planner",
+      "destination": "/kuy-planner/index.html"
+    }
+  ]
+}

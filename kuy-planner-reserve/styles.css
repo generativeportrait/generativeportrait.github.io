@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  --bg-primary: #0F291E;
+  --bg-secondary: #0A1C14;
+  --accent-rose-gold: #D4A387;
+  --accent-rose-hover: #E5B99E;
+  --text-primary: #F5F1EB;
+  --text-muted: #B8A99A;
+  --border-hairline: rgba(212, 163, 135, 0.28);
+  --border-gold-subtle: rgba(212, 163, 135, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  line-height: 1.75;
+  font-weight: 300;
+}
+
+/* Serif Headings */
+.font-serif,
+h1, h2, h3, .serif-display {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Tracking / Letter Spacing */
+.tracking-widest-editorial {
+  letter-spacing: 0.22em;
+}
+
+.tracking-title-editorial {
+  letter-spacing: 0.18em;
+}
+
+/* Hairline Borders */
+.border-hairline {
+  border: 1px solid var(--border-hairline);
+}
+
+.border-b-hairline {
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.border-t-hairline {
+  border-top: 1px solid var(--border-hairline);
+}
+
+/* Subtle Corner Ornaments */
+.corner-ornament {
+  position: relative;
+}
+
+.corner-ornament::before,
+.corner-ornament::after {
+  content: '';
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-color: var(--accent-rose-gold);
+  pointer-events: none;
+}
+
+.corner-ornament::before {
+  top: -1px;
+  left: -1px;
+  border-top: 1px solid var(--accent-rose-gold);
+  border-left: 1px solid var(--accent-rose-gold);
+}
+
+.corner-ornament::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 1px solid var(--accent-rose-gold);
+  border-right: 1px solid var(--accent-rose-gold);
+}
+
+/* Buttons */
+.btn-reserve-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 14px 32px;
+  font-size: 0.8125rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--accent-rose-gold);
+  background-color: transparent;
+  border: 1px solid var(--accent-rose-gold);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  text-decoration: none;
+  border-radius: 0px;
+}
+
+.btn-reserve-primary:hover {
+  background-color: var(--accent-rose-gold);
+  color: var(--bg-secondary);
+  border-color: var(--accent-rose-hover);
+  box-shadow: 0 4px 24px rgba(212, 163, 135, 0.18);
+}
+
+.btn-reserve-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 24px;
+  font-size: 0.8125rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  background-color: transparent;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-reserve-ghost:hover {
+  color: var(--text-primary);
+  border-bottom-color: var(--accent-rose-gold);
+}
+
+/* Animations */
+.reveal-on-scroll {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+body.js-animate .reveal-on-scroll:not(.is-visible) {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.reveal-on-scroll.is-visible {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 163, 135, 0.3);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent-rose-gold);
+}
+
+/* Interactive Tabs for 4 Chapters */
+.chapter-tab-btn {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.chapter-tab-btn.active {
+  color: var(--accent-rose-gold);
+  border-bottom-color: var(--accent-rose-gold);
+}
